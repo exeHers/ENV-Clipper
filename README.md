@@ -74,8 +74,8 @@ On Windows you can also launch [`scripts/run_clipper.bat`](scripts/run_clipper.b
 ## Quick Start
 
 ```bash
-git clone https://github.com/exeHers/<repository-name>.git
-cd <repository-name>
+git clone https://github.com/exeHers/ENV-Clipper.git
+cd ENV-Clipper
 python -m venv .venv
 ```
 
